@@ -1,0 +1,13 @@
+// A closed hi-hat, played once between the beats: white noise through a high-pass filter,
+// very short. `open` (0 to 1) lets it ring longer.
+Synth(
+    params: [(name: "open", value: 0, smooth: 0)],
+    nodes: [
+        ("closed", Envelope(attack: 0.001, decay: 0.045, sustain: 0, release: 0.01, trigger: "start")),
+        ("ring", Envelope(attack: 0.001, decay: 0.25, sustain: 0, release: 0.01, trigger: "start")),
+        ("hiss", Noise(color: White)),
+        ("bright", Filter(input: "hiss", mode: HighPass, cutoff: 7000, resonance: 0.3)),
+    ],
+    output: "bright * (closed * (1 - open) + ring * open) * 0.35",
+    length: 0.3,
+)

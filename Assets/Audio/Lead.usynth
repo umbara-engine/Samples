@@ -1,0 +1,82 @@
+// The Synthesizer sample's instrument: a monophonic subtractive synth whose every knob is a
+// parameter the scene's script sets (SynthPanel.luau). A note sets `freq`, opens `gate` and
+// fires `note`, which starts the envelopes again.
+//
+//   oscillators -> mix -> filter (4 kinds, cutoff moved by an envelope and an LFO)
+//     -> amplitude envelope -> drive -> bit crusher -> echo -> volume
+Synth(
+    params: [
+        // The note.
+        (name: "freq", value: 220, min: 20, max: 5000, smooth: 0.012),
+        (name: "gate", value: 0, min: 0, max: 1, smooth: 0),
+        (name: "vol", value: 0.6, smooth: 0.05),
+        // Oscillators' levels, the pulse's width and the second saw's detune (cents).
+        (name: "sine", value: 0, smooth: 0.05),
+        (name: "saw", value: 0.8, smooth: 0.05),
+        (name: "square", value: 0, smooth: 0.05),
+        (name: "tri", value: 0, smooth: 0.05),
+        (name: "sub", value: 0.3, smooth: 0.05),
+        (name: "noise", value: 0, smooth: 0.05),
+        (name: "pw", value: 0.5, min: 0.05, max: 0.95, smooth: 0.05),
+        (name: "detune", value: 12, min: 0, max: 50, smooth: 0.05),
+        // Vibrato: a sine LFO on the pitch (depth in semitones).
+        (name: "vib_rate", value: 5.5, min: 0.1, max: 12, smooth: 0.05),
+        (name: "vib_depth", value: 0, min: 0, max: 1, smooth: 0.05),
+        // The filter: its kind (0 low-pass, 1 high-pass, 2 band-pass, 3 notch), cutoff (Hz),
+        // resonance, how many octaves its envelope opens it, a triangle LFO's rate and depth.
+        (name: "fmode", value: 0, min: 0, max: 3, smooth: 0),
+        (name: "cutoff", value: 1400, min: 40, max: 14000, smooth: 0.03),
+        (name: "res", value: 0.35, min: 0, max: 0.95, smooth: 0.03),
+        (name: "fenv", value: 0.4, min: 0, max: 1, smooth: 0.03),
+        (name: "lfo_rate", value: 0.5, min: 0.05, max: 20, smooth: 0.05),
+        (name: "lfo_depth", value: 0, min: 0, max: 1, smooth: 0.05),
+        // The amplitude envelope: attack, decay and release (seconds) and sustain (0 to 1).
+        (name: "attack", value: 0.06, min: 0.001, max: 2, smooth: 0),
+        (name: "decay", value: 0.3, min: 0.01, max: 2, smooth: 0),
+        (name: "sustain", value: 0.65, min: 0, max: 1, smooth: 0),
+        (name: "release", value: 0.25, min: 0.01, max: 3, smooth: 0),
+        // Effects: drive, bits and sample rate, echo's time, feedback and mix.
+        (name: "drive", value: 1, min: 1, max: 12, smooth: 0.05),
+        (name: "bits", value: 16, min: 2, max: 16, smooth: 0),
+        (name: "rate", value: 48000, min: 1000, max: 48000, smooth: 0),
+        (name: "echo_time", value: 0.33, min: 0.05, max: 0.9, smooth: 0.25),
+        (name: "echo_fb", value: 0.35, min: 0, max: 0.85, smooth: 0.05),
+        (name: "echo_mix", value: 0.25, min: 0, max: 1, smooth: 0.05),
+    ],
+    nodes: [
+        // Envelopes, restarted by each note and held while the gate is open.
+        ("amp", Envelope(attack: "attack", decay: "decay", sustain: "sustain", release: "release", gate: "gate",
+            trigger: "note")),
+        ("fenv_level", Envelope(attack: 0.004, decay: 0.35, sustain: 0.15, release: 0.3, gate: "gate", trigger: "note")),
+
+        // Oscillators, at the note bent by the vibrato.
+        ("vib", Osc(wave: Sine, freq: "vib_rate")),
+        ("f", Math("freq * (1 + vib * vib_depth * 0.0595)")),
+        ("o_sine", Osc(wave: Sine, freq: "f")),
+        ("o_saw", Osc(wave: Saw, freq: "f")),
+        ("o_saw2", Osc(wave: Saw, freq: "f * (1 + detune * 0.000578)")),
+        ("o_square", Osc(wave: Square, freq: "f", width: "pw")),
+        ("o_tri", Osc(wave: Triangle, freq: "f")),
+        ("o_sub", Osc(wave: Square, freq: "f * 0.5")),
+        ("o_noise", Noise(color: White)),
+        ("mix", Math("o_sine * sine + (o_saw + o_saw2) * 0.5 * saw + o_square * square * 0.7 + o_tri * tri + o_sub * sub * 0.6 + o_noise * noise * 0.4")),
+
+        // The filter: the cutoff opened by the envelope (up to 4 octaves) and swept by the LFO
+        // (up to 2 octaves either way); 2^x is exp(x * ln 2).
+        ("lfo", Osc(wave: Triangle, freq: "lfo_rate")),
+        ("cut", Math("clamp(cutoff * exp((fenv_level * fenv * 4 + lfo * lfo_depth * 2) * 0.6931), 30, 18000)")),
+        ("lp", Filter(input: "mix", mode: LowPass, cutoff: "cut", resonance: "res")),
+        ("hp", Filter(input: "mix", mode: HighPass, cutoff: "cut", resonance: "res")),
+        ("bp", Filter(input: "mix", mode: BandPass, cutoff: "cut", resonance: "res")),
+        ("notch", Filter(input: "mix", mode: Notch, cutoff: "cut", resonance: "res")),
+        ("filtered", Math("lp * (fmode < 0.5) + hp * (fmode >= 0.5) * (fmode < 1.5) * 1.5 + bp * (fmode >= 1.5) * (fmode < 2.5) * 2.4 + notch * (fmode >= 2.5)")),
+
+        // Effects.
+        ("driven", Shape(input: "filtered * amp * 0.5", kind: Tanh, drive: "drive")),
+        ("level", Math("driven / (0.6 + 0.4 * tanh(drive * 0.5))")),
+        ("crushed", Crush(input: "level", bits: "bits", rate: "rate")),
+        ("echo", Delay(input: "crushed", time: "echo_time", feedback: "echo_fb", max: 1.0)),
+    ],
+    // A soft limiter last: whatever the knobs, it stays under 0.9.
+    output: "tanh((crushed * (1 - echo_mix) + echo * echo_mix) * vol * 1.1) * 0.9",
+)

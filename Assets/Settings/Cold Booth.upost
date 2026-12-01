@@ -1,0 +1,248 @@
+(
+    tonemapping: (
+        enabled: false,
+        mode: Neutral,
+    ),
+    exposure: (
+        enabled: false,
+        mode: Fixed,
+        compensation: 0.0,
+        min_ev: -4.0,
+        max_ev: 4.0,
+        adaptation_speed: 2.0,
+    ),
+    bloom: (
+        enabled: false,
+        intensity: 0.4,
+        threshold: 1.0,
+        scatter: 0.7,
+        tint: (
+            r: 1.0,
+            g: 1.0,
+            b: 1.0,
+        ),
+    ),
+    color_adjustments: (
+        enabled: true,
+        temperature: -45.0,
+        tint: 0.0,
+        contrast: 0.25,
+        saturation: -0.35,
+        shadows_tint: (
+            r: 1.0,
+            g: 1.0,
+            b: 1.0,
+        ),
+        highlights_tint: (
+            r: 1.0,
+            g: 1.0,
+            b: 1.0,
+        ),
+    ),
+    color_grading: (
+        enabled: true,
+        red_out: (1.0, 0.0, 0.0),
+        green_out: (0.0, 1.0, 0.0),
+        blue_out: (0.0, 0.0, 1.0),
+        lift: (0.0, 0.02, 0.06),
+        gamma: (1.0, 1.0, 1.0),
+        gain: (0.9, 1.0, 1.15),
+        hue_shift: 0.0,
+        master_curve: (
+            keys: [
+                (
+                    time: 0.0,
+                    value: 0.0,
+                ),
+                (
+                    time: 1.0,
+                    value: 1.0,
+                ),
+            ],
+            smooth: false,
+        ),
+        red_curve: (
+            keys: [
+                (
+                    time: 0.0,
+                    value: 0.0,
+                ),
+                (
+                    time: 1.0,
+                    value: 1.0,
+                ),
+            ],
+            smooth: false,
+        ),
+        green_curve: (
+            keys: [
+                (
+                    time: 0.0,
+                    value: 0.0,
+                ),
+                (
+                    time: 1.0,
+                    value: 1.0,
+                ),
+            ],
+            smooth: false,
+        ),
+        blue_curve: (
+            keys: [
+                (
+                    time: 0.0,
+                    value: 0.0,
+                ),
+                (
+                    time: 1.0,
+                    value: 1.0,
+                ),
+            ],
+            smooth: false,
+        ),
+        hue_vs_hue: (
+            keys: [
+                (
+                    time: 0.0,
+                    value: 0.5,
+                ),
+                (
+                    time: 1.0,
+                    value: 0.5,
+                ),
+            ],
+            smooth: false,
+        ),
+        hue_vs_saturation: (
+            keys: [
+                (
+                    time: 0.0,
+                    value: 0.5,
+                ),
+                (
+                    time: 1.0,
+                    value: 0.5,
+                ),
+            ],
+            smooth: false,
+        ),
+        luminance_vs_saturation: (
+            keys: [
+                (
+                    time: 0.0,
+                    value: 0.5,
+                ),
+                (
+                    time: 1.0,
+                    value: 0.5,
+                ),
+            ],
+            smooth: false,
+        ),
+    ),
+    vignette: (
+        enabled: true,
+        intensity: 0.55,
+        smoothness: 0.35,
+        color: (
+            r: 0.0,
+            g: 0.02,
+            b: 0.08,
+        ),
+        rounded: false,
+    ),
+    chromatic_aberration: (
+        enabled: true,
+        intensity: 0.35,
+    ),
+    ambient_occlusion: (
+        enabled: false,
+        mode: Cortao,
+        quality: Medium,
+        intensity: 1.0,
+        radius: 0.6,
+        denoise: true,
+    ),
+    global_illumination: (
+        enabled: false,
+        intensity: 0.6,
+        resolution: Half,
+        rays: 4,
+        steps: 8,
+        radius: 3.0,
+        thickness: 0.25,
+        radiance_clamp: 4.0,
+        max_distance: 60.0,
+        diffuse_reflectance: 0.5,
+        refine_hits: true,
+        hit_rejection: 0.75,
+        spatial_radius: 1.0,
+        temporal_smoothing: false,
+        temporal_weight: 0.85,
+        ambient_override: false,
+        ambient_removal: 0.75,
+        ambient_reflectance: 0.5,
+        debug: false,
+    ),
+    reflections: (
+        enabled: false,
+        intensity: 1.0,
+        distance: 40.0,
+        quality: Medium,
+        thickness: 0.3,
+        max_roughness: 0.6,
+        blur: 0.5,
+    ),
+    depth_of_field: (
+        enabled: false,
+        mode: Manual,
+        focus_distance: 10.0,
+        quality: Medium,
+        focus_range: 3.0,
+        near_transition: 5.0,
+        far_transition: 10.0,
+        near_blur: 8.0,
+        far_blur: 8.0,
+        focal_length: 50.0,
+        aperture: 2.8,
+        max_blur: 16.0,
+    ),
+    motion_blur: (
+        enabled: false,
+        intensity: 0.5,
+    ),
+    sharpening: (
+        enabled: false,
+        sharpness: 0.5,
+    ),
+    volumetric_fog: (
+        enabled: false,
+        density: 0.03,
+        base_height: 0.0,
+        height_falloff: 0.15,
+        anisotropy: 0.6,
+        tint: (
+            r: 1.0,
+            g: 1.0,
+            b: 1.0,
+        ),
+        sky_light: 0.5,
+        max_distance: 80.0,
+        quality: Medium,
+    ),
+    god_rays: (
+        enabled: false,
+        intensity: 1.0,
+        threshold: 1.0,
+        ray_length: 0.8,
+        decay: 0.97,
+        quality: Medium,
+        tint: (
+            r: 1.0,
+            g: 1.0,
+            b: 1.0,
+        ),
+    ),
+    custom: [],
+    turned_off: [],
+)

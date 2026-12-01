@@ -1,0 +1,13 @@
+// A kick drum, played once on the beat (Audio.play_clip): a sine falling fast in pitch, with
+// a click at its start. `punch` (0 to 1) makes it deeper and longer.
+Synth(
+    params: [(name: "punch", value: 0.5, smooth: 0)],
+    nodes: [
+        ("body", Envelope(attack: 0.001, decay: 0.32, sustain: 0, release: 0.01, trigger: "start")),
+        ("sweep", Envelope(attack: 0.0, decay: 0.06, sustain: 0, release: 0.01, trigger: "start")),
+        ("tone", Osc(wave: Sine, freq: "45 + 30 * punch + 220 * sweep")),
+        ("click", Noise(color: White)),
+    ],
+    output: "tanh((tone * body * (1.2 + punch) + click * sweep * sweep * 0.25) * 1.5) * 0.8",
+    length: 0.4,
+)

@@ -1,0 +1,8 @@
+# Scenes and prefabs are merged entity by entity (Assets > Set Up Git Merging).
+*.uscene merge=umbara
+*.uprefab merge=umbara
+# Text assets keep LF line ends on every system.
+*.uscene text eol=lf
+*.uprefab text eol=lf
+*.meta text eol=lf
+*.luau text eol=lf
