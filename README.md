@@ -1,3 +1,5 @@
+![Umbara Samples: the Graphics settings sample](splash.png)
+
 # Umbara Samples
 
 A tour of what [Umbara](https://github.com/umbara-engine/Umbara) 0.1.0 does, one scene per
@@ -15,22 +17,6 @@ opens a sample, and **Esc** or its **Menu** button comes back.
 | **Splines** | A road and its glowing barriers laid along splines, cars following the curve with light trails, and cameras that orbit, chase, ride a rail (another spline) or go on board. |
 
 Everything is made from the engine's built-in meshes and materials: no imported art.
-
-## How it's made
-
-The scenes, materials and post-processing profiles are generated with `umbara-cli` by
-[`Source/build.py`](Source/build.py) (its helpers are in `Source/umbara_build.py`): change it
-and build again rather than editing the `.uscene` files by hand. The behaviour is in the Luau
-scripts under `Assets/Scripts/`.
-
-```sh
-UMBARA_CLI=path/to/umbara-cli python Source/build.py            # every scene
-UMBARA_CLI=path/to/umbara-cli python Source/build.py Physics    # one of them
-umbara-cli check .
-umbara-cli run . Lighting --seconds 3 --shot lighting.png
-```
-
-`umbara-cli` is found on the `PATH` when `UMBARA_CLI` isn't set. Python 3.9 or later.
 
 ## Scripts worth reading
 
