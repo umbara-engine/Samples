@@ -1,0 +1,18 @@
+# umbara-cli smoke .: the samples checked, then each of their scenes played for a while.
+check
+run Menu --seconds 2
+never warning:
+run GraphicsSettings --seconds 2
+never warning:
+run Lighting --seconds 2
+never warning:
+run Particles --seconds 3
+never warning:
+run Physics --seconds 4
+never warning:
+run Splines --seconds 2
+never warning:
+run Synthesizer --seconds 2
+never warning:
+run Telemetry --seconds 2
+never warning:
