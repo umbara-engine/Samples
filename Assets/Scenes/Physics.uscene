@@ -1,7 +1,7 @@
 (
   entities: [
     (
-      id: (1435857719629178),
+      id: (7156273545869877),
       name: "Main Camera",
       components: [
         Transform((
@@ -26,6 +26,8 @@
           depth: 0.0,
           msaa: Off,
           anti_aliasing: Taa,
+          taa_history: 0.9,
+          taa_clip: 1.25,
           post_processing: true,
           occlusion_culling: true,
           volume_mask: 4294967295,
@@ -82,7 +84,7 @@
       ],
     ),
     (
-      id: (7598826483493181),
+      id: (5986374710741312),
       name: "Directional Light",
       components: [
         Transform((
@@ -114,7 +116,7 @@
       ],
     ),
     (
-      id: (6056209700660772),
+      id: (1850365316217494),
       name: "Post Process Volume",
       components: [
         Transform((
@@ -136,7 +138,7 @@
       ],
     ),
     (
-      id: (4384850282306223),
+      id: (842280023696511),
       name: "Ground",
       components: [
         Transform((
@@ -175,7 +177,7 @@
       ],
     ),
     (
-      id: (21582696419158),
+      id: (2214398331951414),
       name: "Wall N",
       components: [
         Transform((
@@ -214,7 +216,7 @@
       ],
     ),
     (
-      id: (5342502040497003),
+      id: (6051922753189185),
       name: "Wall S",
       components: [
         Transform((
@@ -253,7 +255,7 @@
       ],
     ),
     (
-      id: (6672382768048637),
+      id: (3133959286621995),
       name: "Wall W",
       components: [
         Transform((
@@ -292,7 +294,7 @@
       ],
     ),
     (
-      id: (4976122140810666),
+      id: (7762026558935289),
       name: "Wall E",
       components: [
         Transform((
@@ -331,7 +333,7 @@
       ],
     ),
     (
-      id: (5671538965059289),
+      id: (8575521673298326),
       name: "Tower",
       components: [
         Transform((
@@ -342,9 +344,9 @@
       ],
     ),
     (
-      id: (3063103617907260),
+      id: (3600759995315585),
       name: "Crate 1",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-2.05, 0.4, -0.41),
@@ -402,9 +404,9 @@
       ],
     ),
     (
-      id: (7849392215217633),
+      id: (1217653697065935),
       name: "Crate 2",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-2.05, 0.4, 0.41),
@@ -462,9 +464,9 @@
       ],
     ),
     (
-      id: (449286950974867),
+      id: (553226791712829),
       name: "Crate 3",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-1.23, 0.4, -0.41),
@@ -522,9 +524,9 @@
       ],
     ),
     (
-      id: (5891004044773547),
+      id: (7664807203159702),
       name: "Crate 4",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-1.23, 0.4, 0.41),
@@ -582,9 +584,9 @@
       ],
     ),
     (
-      id: (2554533757949395),
+      id: (5750481472875632),
       name: "Crate 5",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-0.41, 0.4, -0.41),
@@ -642,9 +644,9 @@
       ],
     ),
     (
-      id: (5845560906722758),
+      id: (6822484932830899),
       name: "Crate 6",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-0.41, 0.4, 0.41),
@@ -702,9 +704,9 @@
       ],
     ),
     (
-      id: (4941432630712430),
+      id: (1533820825151370),
       name: "Crate 7",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (0.41, 0.4, -0.41),
@@ -762,9 +764,9 @@
       ],
     ),
     (
-      id: (2156577138489864),
+      id: (7498376647839729),
       name: "Crate 8",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (0.41, 0.4, 0.41),
@@ -822,9 +824,9 @@
       ],
     ),
     (
-      id: (5013124570991082),
+      id: (4962697077860049),
       name: "Crate 9",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (1.23, 0.4, -0.41),
@@ -882,9 +884,9 @@
       ],
     ),
     (
-      id: (4903679027102257),
+      id: (6888853182261159),
       name: "Crate 10",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (1.23, 0.4, 0.41),
@@ -942,9 +944,9 @@
       ],
     ),
     (
-      id: (3459993317588884),
+      id: (8942536973132769),
       name: "Crate 11",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (2.05, 0.4, -0.41),
@@ -1002,9 +1004,9 @@
       ],
     ),
     (
-      id: (55392729627533),
+      id: (150993759018847),
       name: "Crate 12",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (2.05, 0.4, 0.41),
@@ -1062,9 +1064,9 @@
       ],
     ),
     (
-      id: (899490651750292),
+      id: (4813239508561151),
       name: "Crate 13",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-1.64, 1.205, -0.41),
@@ -1122,9 +1124,9 @@
       ],
     ),
     (
-      id: (4665473361397132),
+      id: (3036513562027077),
       name: "Crate 14",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-1.64, 1.205, 0.41),
@@ -1182,9 +1184,9 @@
       ],
     ),
     (
-      id: (6448477617243468),
+      id: (5776114034601896),
       name: "Crate 15",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-0.82, 1.205, -0.41),
@@ -1242,9 +1244,9 @@
       ],
     ),
     (
-      id: (461163515564512),
+      id: (1474636381721688),
       name: "Crate 16",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-0.82, 1.205, 0.41),
@@ -1302,9 +1304,9 @@
       ],
     ),
     (
-      id: (6974130048447637),
+      id: (8521930932541397),
       name: "Crate 17",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (0.0, 1.205, -0.41),
@@ -1362,9 +1364,9 @@
       ],
     ),
     (
-      id: (1766013053515568),
+      id: (4915079853425741),
       name: "Crate 18",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (0.0, 1.205, 0.41),
@@ -1422,9 +1424,9 @@
       ],
     ),
     (
-      id: (3141880226907732),
+      id: (3211205234684203),
       name: "Crate 19",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (0.82, 1.205, -0.41),
@@ -1482,9 +1484,9 @@
       ],
     ),
     (
-      id: (5501199280062916),
+      id: (1542734544450674),
       name: "Crate 20",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (0.82, 1.205, 0.41),
@@ -1542,9 +1544,9 @@
       ],
     ),
     (
-      id: (3432069071345555),
+      id: (4443153402402158),
       name: "Crate 21",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (1.64, 1.205, -0.41),
@@ -1602,9 +1604,9 @@
       ],
     ),
     (
-      id: (4341018177126860),
+      id: (6776222622665560),
       name: "Crate 22",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (1.64, 1.205, 0.41),
@@ -1662,9 +1664,9 @@
       ],
     ),
     (
-      id: (4117950386071483),
+      id: (3534556128307011),
       name: "Crate 23",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-1.23, 2.01, -0.41),
@@ -1722,9 +1724,9 @@
       ],
     ),
     (
-      id: (8089056543506186),
+      id: (7766596439568848),
       name: "Crate 24",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-1.23, 2.01, 0.41),
@@ -1782,9 +1784,9 @@
       ],
     ),
     (
-      id: (7197490633660564),
+      id: (5460239205826155),
       name: "Crate 25",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-0.41, 2.01, -0.41),
@@ -1842,9 +1844,9 @@
       ],
     ),
     (
-      id: (699328614153328),
+      id: (6580443513473094),
       name: "Crate 26",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-0.41, 2.01, 0.41),
@@ -1902,9 +1904,9 @@
       ],
     ),
     (
-      id: (1263935300592119),
+      id: (2940259555492620),
       name: "Crate 27",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (0.41, 2.01, -0.41),
@@ -1962,9 +1964,9 @@
       ],
     ),
     (
-      id: (3331972762172805),
+      id: (1745097641015092),
       name: "Crate 28",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (0.41, 2.01, 0.41),
@@ -2022,9 +2024,9 @@
       ],
     ),
     (
-      id: (3488234763609749),
+      id: (6038711554874217),
       name: "Crate 29",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (1.23, 2.01, -0.41),
@@ -2082,9 +2084,9 @@
       ],
     ),
     (
-      id: (5839819193452214),
+      id: (4878194497209375),
       name: "Crate 30",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (1.23, 2.01, 0.41),
@@ -2142,9 +2144,9 @@
       ],
     ),
     (
-      id: (2691278992457428),
+      id: (8004349521584462),
       name: "Crate 31",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-0.82, 2.815, -0.41),
@@ -2202,9 +2204,9 @@
       ],
     ),
     (
-      id: (6364164343834970),
+      id: (3724691479816472),
       name: "Crate 32",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-0.82, 2.815, 0.41),
@@ -2262,9 +2264,9 @@
       ],
     ),
     (
-      id: (4725012823367757),
+      id: (8060899856630069),
       name: "Crate 33",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (0.0, 2.815, -0.41),
@@ -2322,9 +2324,9 @@
       ],
     ),
     (
-      id: (7548414217559709),
+      id: (2429643588584952),
       name: "Crate 34",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (0.0, 2.815, 0.41),
@@ -2382,9 +2384,9 @@
       ],
     ),
     (
-      id: (566116480390734),
+      id: (7475323343485469),
       name: "Crate 35",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (0.82, 2.815, -0.41),
@@ -2442,9 +2444,9 @@
       ],
     ),
     (
-      id: (7098943689927179),
+      id: (1547379463188032),
       name: "Crate 36",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (0.82, 2.815, 0.41),
@@ -2502,9 +2504,9 @@
       ],
     ),
     (
-      id: (638294972010170),
+      id: (1064379121432777),
       name: "Crate 37",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-0.41, 3.62, -0.41),
@@ -2562,9 +2564,9 @@
       ],
     ),
     (
-      id: (8150731711583123),
+      id: (5759152526300476),
       name: "Crate 38",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (-0.41, 3.62, 0.41),
@@ -2622,9 +2624,9 @@
       ],
     ),
     (
-      id: (6542987894863146),
+      id: (6682188951451993),
       name: "Crate 39",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (0.41, 3.62, -0.41),
@@ -2682,9 +2684,9 @@
       ],
     ),
     (
-      id: (8828179345438745),
+      id: (3046349080248897),
       name: "Crate 40",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (0.41, 3.62, 0.41),
@@ -2742,9 +2744,9 @@
       ],
     ),
     (
-      id: (6563952704615570),
+      id: (5632128821965114),
       name: "Crate 41",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (0.0, 4.425, -0.41),
@@ -2802,9 +2804,9 @@
       ],
     ),
     (
-      id: (6015025875741420),
+      id: (1833917813721254),
       name: "Crate 42",
-      parent: Some((5671538965059289)),
+      parent: Some((8575521673298326)),
       components: [
         Transform((
           position: (0.0, 4.425, 0.41),
@@ -2862,7 +2864,7 @@
       ],
     ),
     (
-      id: (8959043582981418),
+      id: (4098295985749295),
       name: "Dominoes",
       components: [
         Transform((
@@ -2873,9 +2875,9 @@
       ],
     ),
     (
-      id: (6080886009512716),
+      id: (3315094560183098),
       name: "Domino 1",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-4.69846, 0.5, 7.7101),
@@ -2933,9 +2935,9 @@
       ],
     ),
     (
-      id: (3266947949074825),
+      id: (668479023532524),
       name: "Domino 2",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-4.8335, 0.5, 7.27956),
@@ -2993,9 +2995,9 @@
       ],
     ),
     (
-      id: (6963607408307286),
+      id: (7829380374242747),
       name: "Domino 3",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-4.92917, 0.5, 6.83859),
@@ -3053,9 +3055,9 @@
       ],
     ),
     (
-      id: (5611054821288217),
+      id: (3078921217606035),
       name: "Domino 4",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-4.9847, 0.5, 6.3908),
@@ -3113,9 +3115,9 @@
       ],
     ),
     (
-      id: (7888020357827688),
+      id: (211787985865672),
       name: "Domino 5",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-4.99964, 0.5, 5.93982),
@@ -3173,9 +3175,9 @@
       ],
     ),
     (
-      id: (1267483784236918),
+      id: (6637961528925895),
       name: "Domino 6",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-4.97385, 0.5, 5.48933),
@@ -3233,9 +3235,9 @@
       ],
     ),
     (
-      id: (3425862451031588),
+      id: (1860313312692685),
       name: "Domino 7",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-4.90756, 0.5, 5.043),
@@ -3293,9 +3295,9 @@
       ],
     ),
     (
-      id: (8802736780220849),
+      id: (5318912546669814),
       name: "Domino 8",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-4.8013, 0.5, 4.60447),
@@ -3353,9 +3355,9 @@
       ],
     ),
     (
-      id: (283695914465074),
+      id: (6923577956057048),
       name: "Domino 9",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-4.65594, 0.5, 4.1773),
@@ -3413,9 +3415,9 @@
       ],
     ),
     (
-      id: (7171462690670278),
+      id: (8477806479286533),
       name: "Domino 10",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-4.47266, 0.5, 3.76497),
@@ -3473,9 +3475,9 @@
       ],
     ),
     (
-      id: (3298956995779286),
+      id: (71360435617778),
       name: "Domino 11",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-4.25295, 0.5, 3.37085),
@@ -3533,9 +3535,9 @@
       ],
     ),
     (
-      id: (5109719031914343),
+      id: (7145487611826462),
       name: "Domino 12",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-3.9986, 0.5, 2.99814),
@@ -3593,9 +3595,9 @@
       ],
     ),
     (
-      id: (5010177949787592),
+      id: (7296844721869954),
       name: "Domino 13",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-3.71169, 0.5, 2.64988),
@@ -3653,9 +3655,9 @@
       ],
     ),
     (
-      id: (3733131938988191),
+      id: (3599643758465822),
       name: "Domino 14",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-3.39456, 0.5, 2.3289),
@@ -3713,9 +3715,9 @@
       ],
     ),
     (
-      id: (5712828476280440),
+      id: (4804424750917023),
       name: "Domino 15",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-3.04977, 0.5, 2.03782),
@@ -3773,9 +3775,9 @@
       ],
     ),
     (
-      id: (479636743794537),
+      id: (8112232903354490),
       name: "Domino 16",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-2.68015, 0.5, 1.77901),
@@ -3833,9 +3835,9 @@
       ],
     ),
     (
-      id: (8566942390933343),
+      id: (2513226398826287),
       name: "Domino 17",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-2.2887, 0.5, 1.55457),
@@ -3893,9 +3895,9 @@
       ],
     ),
     (
-      id: (149825435013323),
+      id: (713141123211314),
       name: "Domino 18",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-1.87861, 0.5, 1.36634),
@@ -3953,9 +3955,9 @@
       ],
     ),
     (
-      id: (5587899461987448),
+      id: (604048230490553),
       name: "Domino 19",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-1.45322, 0.5, 1.21584),
@@ -4013,9 +4015,9 @@
       ],
     ),
     (
-      id: (388308723359250),
+      id: (8921858985649604),
       name: "Domino 20",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-1.016, 0.5, 1.10431),
@@ -4073,9 +4075,9 @@
       ],
     ),
     (
-      id: (3639832871941093),
+      id: (1595531759985438),
       name: "Domino 21",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-0.570501, 0.5, 1.03265),
@@ -4133,9 +4135,9 @@
       ],
     ),
     (
-      id: (8280838973616799),
+      id: (8385066108781737),
       name: "Domino 22",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (-0.120356, 0.5, 1.00145),
@@ -4193,9 +4195,9 @@
       ],
     ),
     (
-      id: (1832872787359274),
+      id: (4274811724929747),
       name: "Domino 23",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (0.330769, 0.5, 1.01095),
@@ -4253,9 +4255,9 @@
       ],
     ),
     (
-      id: (3934207774456092),
+      id: (6564671115147195),
       name: "Domino 24",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (0.7792, 0.5, 1.06109),
@@ -4313,9 +4315,9 @@
       ],
     ),
     (
-      id: (6569269597541575),
+      id: (6027167059544304),
       name: "Domino 25",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (1.22129, 0.5, 1.15145),
@@ -4373,9 +4375,9 @@
       ],
     ),
     (
-      id: (5912553255521496),
+      id: (6010974419760221),
       name: "Domino 26",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (1.65342, 0.5, 1.28129),
@@ -4433,9 +4435,9 @@
       ],
     ),
     (
-      id: (1811368707575199),
+      id: (7904052742035680),
       name: "Domino 27",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (2.0721, 0.5, 1.44957),
@@ -4493,9 +4495,9 @@
       ],
     ),
     (
-      id: (8644180490296474),
+      id: (7153428133941266),
       name: "Domino 28",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (2.47389, 0.5, 1.65491),
@@ -4553,9 +4555,9 @@
       ],
     ),
     (
-      id: (304143280756669),
+      id: (5104049088776053),
       name: "Domino 29",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (2.85554, 0.5, 1.89563),
@@ -4613,9 +4615,9 @@
       ],
     ),
     (
-      id: (1347935390102056),
+      id: (4193929997391227),
       name: "Domino 30",
-      parent: Some((8959043582981418)),
+      parent: Some((4098295985749295)),
       components: [
         Transform((
           position: (3.21394, 0.5, 2.16978),
@@ -4673,7 +4675,7 @@
       ],
     ),
     (
-      id: (7827974292952916),
+      id: (2333922705201643),
       name: "Gantry Post A",
       components: [
         Transform((
@@ -4712,7 +4714,7 @@
       ],
     ),
     (
-      id: (3192695619623052),
+      id: (1517011646713945),
       name: "Gantry Post B",
       components: [
         Transform((
@@ -4751,7 +4753,7 @@
       ],
     ),
     (
-      id: (2814194740444673),
+      id: (7899293519417015),
       name: "Gantry Beam",
       components: [
         Transform((
@@ -4790,7 +4792,7 @@
       ],
     ),
     (
-      id: (1793681628579843),
+      id: (563065612148429),
       name: "Chain",
       components: [
         Transform((
@@ -4801,9 +4803,9 @@
       ],
     ),
     (
-      id: (3889179826204142),
+      id: (6670786138650230),
       name: "Link 1",
-      parent: Some((1793681628579843)),
+      parent: Some((563065612148429)),
       components: [
         Transform((
           position: (0.0, 6.85, 0.0),
@@ -4862,7 +4864,7 @@
           enabled: true,
           kind: Ball,
           connected: (0),
-          anchor: (0.0, 0.3, 0.0),
+          anchor: (0.0, 1.0, 0.0),
           connected_anchor: (-5.5, 7.15, -1.0),
           axis: (1.0, 0.0, 0.0),
           use_limits: false,
@@ -4876,9 +4878,9 @@
       ],
     ),
     (
-      id: (1164390441901189),
+      id: (4552734418501027),
       name: "Link 2",
-      parent: Some((1793681628579843)),
+      parent: Some((563065612148429)),
       components: [
         Transform((
           position: (0.0, 6.25, 0.0),
@@ -4936,9 +4938,9 @@
         Joint((
           enabled: true,
           kind: Ball,
-          connected: (3889179826204142),
-          anchor: (0.0, 0.3, 0.0),
-          connected_anchor: (0.0, -0.3, 0.0),
+          connected: (6670786138650230),
+          anchor: (0.0, 1.0, 0.0),
+          connected_anchor: (0.0, -1.0, 0.0),
           axis: (1.0, 0.0, 0.0),
           use_limits: false,
           min_limit: -45.0,
@@ -4951,9 +4953,9 @@
       ],
     ),
     (
-      id: (5816789016768019),
+      id: (5219288117897489),
       name: "Link 3",
-      parent: Some((1793681628579843)),
+      parent: Some((563065612148429)),
       components: [
         Transform((
           position: (0.0, 5.65, 0.0),
@@ -5011,9 +5013,9 @@
         Joint((
           enabled: true,
           kind: Ball,
-          connected: (1164390441901189),
-          anchor: (0.0, 0.3, 0.0),
-          connected_anchor: (0.0, -0.3, 0.0),
+          connected: (4552734418501027),
+          anchor: (0.0, 1.0, 0.0),
+          connected_anchor: (0.0, -1.0, 0.0),
           axis: (1.0, 0.0, 0.0),
           use_limits: false,
           min_limit: -45.0,
@@ -5026,9 +5028,9 @@
       ],
     ),
     (
-      id: (707065895457325),
+      id: (7349211414893543),
       name: "Link 4",
-      parent: Some((1793681628579843)),
+      parent: Some((563065612148429)),
       components: [
         Transform((
           position: (0.0, 5.05, 0.0),
@@ -5086,9 +5088,9 @@
         Joint((
           enabled: true,
           kind: Ball,
-          connected: (5816789016768019),
-          anchor: (0.0, 0.3, 0.0),
-          connected_anchor: (0.0, -0.3, 0.0),
+          connected: (5219288117897489),
+          anchor: (0.0, 1.0, 0.0),
+          connected_anchor: (0.0, -1.0, 0.0),
           axis: (1.0, 0.0, 0.0),
           use_limits: false,
           min_limit: -45.0,
@@ -5101,9 +5103,9 @@
       ],
     ),
     (
-      id: (7903700486114281),
+      id: (3962995622917602),
       name: "Link 5",
-      parent: Some((1793681628579843)),
+      parent: Some((563065612148429)),
       components: [
         Transform((
           position: (0.0, 4.45, 0.0),
@@ -5161,9 +5163,9 @@
         Joint((
           enabled: true,
           kind: Ball,
-          connected: (707065895457325),
-          anchor: (0.0, 0.3, 0.0),
-          connected_anchor: (0.0, -0.3, 0.0),
+          connected: (7349211414893543),
+          anchor: (0.0, 1.0, 0.0),
+          connected_anchor: (0.0, -1.0, 0.0),
           axis: (1.0, 0.0, 0.0),
           use_limits: false,
           min_limit: -45.0,
@@ -5176,9 +5178,9 @@
       ],
     ),
     (
-      id: (4180560374989881),
+      id: (1094916299773005),
       name: "Link 6",
-      parent: Some((1793681628579843)),
+      parent: Some((563065612148429)),
       components: [
         Transform((
           position: (0.0, 3.85, 0.0),
@@ -5236,9 +5238,9 @@
         Joint((
           enabled: true,
           kind: Ball,
-          connected: (7903700486114281),
-          anchor: (0.0, 0.3, 0.0),
-          connected_anchor: (0.0, -0.3, 0.0),
+          connected: (3962995622917602),
+          anchor: (0.0, 1.0, 0.0),
+          connected_anchor: (0.0, -1.0, 0.0),
           axis: (1.0, 0.0, 0.0),
           use_limits: false,
           min_limit: -45.0,
@@ -5251,9 +5253,9 @@
       ],
     ),
     (
-      id: (886174274823571),
+      id: (3480717975088851),
       name: "Link 7",
-      parent: Some((1793681628579843)),
+      parent: Some((563065612148429)),
       components: [
         Transform((
           position: (0.0, 3.25, 0.0),
@@ -5311,9 +5313,9 @@
         Joint((
           enabled: true,
           kind: Ball,
-          connected: (4180560374989881),
-          anchor: (0.0, 0.3, 0.0),
-          connected_anchor: (0.0, -0.3, 0.0),
+          connected: (1094916299773005),
+          anchor: (0.0, 1.0, 0.0),
+          connected_anchor: (0.0, -1.0, 0.0),
           axis: (1.0, 0.0, 0.0),
           use_limits: false,
           min_limit: -45.0,
@@ -5326,9 +5328,9 @@
       ],
     ),
     (
-      id: (3562570739207782),
+      id: (7897771816940923),
       name: "Link 8",
-      parent: Some((1793681628579843)),
+      parent: Some((563065612148429)),
       components: [
         Transform((
           position: (0.0, 2.65, 0.0),
@@ -5386,9 +5388,9 @@
         Joint((
           enabled: true,
           kind: Ball,
-          connected: (886174274823571),
-          anchor: (0.0, 0.3, 0.0),
-          connected_anchor: (0.0, -0.3, 0.0),
+          connected: (3480717975088851),
+          anchor: (0.0, 1.0, 0.0),
+          connected_anchor: (0.0, -1.0, 0.0),
           axis: (1.0, 0.0, 0.0),
           use_limits: false,
           min_limit: -45.0,
@@ -5401,9 +5403,9 @@
       ],
     ),
     (
-      id: (6685036687616833),
+      id: (3014605455869190),
       name: "Wrecking Ball",
-      parent: Some((1793681628579843)),
+      parent: Some((563065612148429)),
       components: [
         Transform((
           position: (0.0, 1.8, 0.0),
@@ -5461,9 +5463,9 @@
         Joint((
           enabled: true,
           kind: Ball,
-          connected: (3562570739207782),
-          anchor: (0.0, 0.3, 0.0),
-          connected_anchor: (0.0, -0.3, 0.0),
+          connected: (7897771816940923),
+          anchor: (0.0, 0.23077, 0.0),
+          connected_anchor: (0.0, -1.0, 0.0),
           axis: (1.0, 0.0, 0.0),
           use_limits: false,
           min_limit: -45.0,
@@ -5476,7 +5478,7 @@
       ],
     ),
     (
-      id: (1496345835764608),
+      id: (6044790554686248),
       name: "Wedge",
       components: [
         Transform((
@@ -5515,7 +5517,7 @@
       ],
     ),
     (
-      id: (930513303918903),
+      id: (19143680698804),
       name: "Plank",
       components: [
         Transform((
@@ -5589,7 +5591,7 @@
       ],
     ),
     (
-      id: (8249530913917504),
+      id: (7227967343946292),
       name: "Weight",
       components: [
         Transform((
@@ -5648,7 +5650,7 @@
       ],
     ),
     (
-      id: (8701653305057191),
+      id: (3652721720726277),
       name: "Bouncy 1",
       components: [
         Transform((
@@ -5707,7 +5709,7 @@
       ],
     ),
     (
-      id: (2811049632202317),
+      id: (5823569548862220),
       name: "Bouncy 2",
       components: [
         Transform((
@@ -5766,7 +5768,7 @@
       ],
     ),
     (
-      id: (3158073112042106),
+      id: (1309020991986431),
       name: "Bouncy 3",
       components: [
         Transform((
@@ -5825,7 +5827,7 @@
       ],
     ),
     (
-      id: (4891114789525544),
+      id: (6168801729937148),
       name: "Bouncy 4",
       components: [
         Transform((
@@ -5884,7 +5886,7 @@
       ],
     ),
     (
-      id: (439980274577959),
+      id: (7390749382209085),
       name: "Bouncy 5",
       components: [
         Transform((
@@ -5943,7 +5945,7 @@
       ],
     ),
     (
-      id: (252564034883524),
+      id: (6295391551891347),
       name: "Blast",
       components: [
         Transform((
@@ -6031,7 +6033,7 @@
       ],
     ),
     (
-      id: (8925398570641322),
+      id: (1074671174772057),
       name: "Canvas",
       components: [
         Transform((
@@ -6067,9 +6069,9 @@
       ],
     ),
     (
-      id: (307528631171362),
+      id: (9197930934331),
       name: "Header",
-      parent: Some((8925398570641322)),
+      parent: Some((1074671174772057)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -6187,9 +6189,9 @@
       ],
     ),
     (
-      id: (2548183165039928),
+      id: (5087957229585131),
       name: "Accent",
-      parent: Some((307528631171362)),
+      parent: Some((9197930934331)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -6230,9 +6232,9 @@
       ],
     ),
     (
-      id: (7559162879722925),
+      id: (3567956557852515),
       name: "Title",
-      parent: Some((307528631171362)),
+      parent: Some((9197930934331)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -6276,9 +6278,9 @@
       ],
     ),
     (
-      id: (7338493262868875),
+      id: (2780732570987311),
       name: "Subtitle",
-      parent: Some((307528631171362)),
+      parent: Some((9197930934331)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -6322,9 +6324,9 @@
       ],
     ),
     (
-      id: (6012584702748744),
+      id: (487751391365244),
       name: "Back",
-      parent: Some((307528631171362)),
+      parent: Some((9197930934331)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -6489,9 +6491,9 @@
       ],
     ),
     (
-      id: (1649506326053290),
+      id: (1876753831841808),
       name: "Label",
-      parent: Some((6012584702748744)),
+      parent: Some((487751391365244)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -6535,9 +6537,9 @@
       ],
     ),
     (
-      id: (8759567032813230),
+      id: (4228241004976784),
       name: "Stats Panel",
-      parent: Some((8925398570641322)),
+      parent: Some((1074671174772057)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -6655,9 +6657,9 @@
       ],
     ),
     (
-      id: (1092665131348818),
+      id: (4930889444639567),
       name: "Stats",
-      parent: Some((8759567032813230)),
+      parent: Some((4228241004976784)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -6701,9 +6703,9 @@
       ],
     ),
     (
-      id: (704885498516193),
+      id: (5359337691256789),
       name: "Hint",
-      parent: Some((8925398570641322)),
+      parent: Some((1074671174772057)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -6824,9 +6826,9 @@
       ],
     ),
     (
-      id: (4437580048615144),
+      id: (6542550338253028),
       name: "Experiments",
-      parent: Some((8925398570641322)),
+      parent: Some((1074671174772057)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -6944,9 +6946,9 @@
       ],
     ),
     (
-      id: (3487805529082344),
+      id: (8015003993123309),
       name: "Title",
-      parent: Some((4437580048615144)),
+      parent: Some((6542550338253028)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -6990,9 +6992,9 @@
       ],
     ),
     (
-      id: (5297799691232442),
+      id: (2013285996250342),
       name: "Do rain",
-      parent: Some((4437580048615144)),
+      parent: Some((6542550338253028)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -7157,9 +7159,9 @@
       ],
     ),
     (
-      id: (1204383332801552),
+      id: (39199521410088),
       name: "Label",
-      parent: Some((5297799691232442)),
+      parent: Some((2013285996250342)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -7203,9 +7205,9 @@
       ],
     ),
     (
-      id: (4100786211961489),
+      id: (2333758566838402),
       name: "Do explode",
-      parent: Some((4437580048615144)),
+      parent: Some((6542550338253028)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -7370,9 +7372,9 @@
       ],
     ),
     (
-      id: (6809674216183783),
+      id: (8737392146861442),
       name: "Label",
-      parent: Some((4100786211961489)),
+      parent: Some((2333758566838402)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -7416,9 +7418,9 @@
       ],
     ),
     (
-      id: (2951951626760484),
+      id: (5924319253302994),
       name: "Do swing",
-      parent: Some((4437580048615144)),
+      parent: Some((6542550338253028)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -7583,9 +7585,9 @@
       ],
     ),
     (
-      id: (2932251741346810),
+      id: (3821233381175219),
       name: "Label",
-      parent: Some((2951951626760484)),
+      parent: Some((5924319253302994)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -7629,9 +7631,9 @@
       ],
     ),
     (
-      id: (7576630399856029),
+      id: (6970406278907715),
       name: "Do dominoes",
-      parent: Some((4437580048615144)),
+      parent: Some((6542550338253028)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -7796,9 +7798,9 @@
       ],
     ),
     (
-      id: (7881908526797966),
+      id: (8206553745757692),
       name: "Label",
-      parent: Some((7576630399856029)),
+      parent: Some((6970406278907715)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -7842,9 +7844,9 @@
       ],
     ),
     (
-      id: (3233264180525915),
+      id: (7127355576744910),
       name: "Do reset",
-      parent: Some((4437580048615144)),
+      parent: Some((6542550338253028)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -8009,9 +8011,9 @@
       ],
     ),
     (
-      id: (160984586873770),
+      id: (7414633050781481),
       name: "Label",
-      parent: Some((3233264180525915)),
+      parent: Some((7127355576744910)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -8055,9 +8057,9 @@
       ],
     ),
     (
-      id: (7233363532241569),
+      id: (1626295953641273),
       name: "slow",
-      parent: Some((4437580048615144)),
+      parent: Some((6542550338253028)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -8074,9 +8076,9 @@
       ],
     ),
     (
-      id: (4059760952835271),
+      id: (4601432666620125),
       name: "Label",
-      parent: Some((7233363532241569)),
+      parent: Some((1626295953641273)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -8120,9 +8122,9 @@
       ],
     ),
     (
-      id: (6608015099257492),
+      id: (2520249953076569),
       name: "Control",
-      parent: Some((7233363532241569)),
+      parent: Some((1626295953641273)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -8179,9 +8181,9 @@
       ],
     ),
     (
-      id: (8338379104227701),
+      id: (6895776049618612),
       name: "gravity",
-      parent: Some((4437580048615144)),
+      parent: Some((6542550338253028)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -8198,9 +8200,9 @@
       ],
     ),
     (
-      id: (125213533318380),
+      id: (4797970581040319),
       name: "Label",
-      parent: Some((8338379104227701)),
+      parent: Some((6895776049618612)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -8244,9 +8246,9 @@
       ],
     ),
     (
-      id: (2678834419135035),
+      id: (7933295319150316),
       name: "Control",
-      parent: Some((8338379104227701)),
+      parent: Some((6895776049618612)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -8312,9 +8314,9 @@
       ],
     ),
     (
-      id: (3855062374299209),
+      id: (4469559285708532),
       name: "Value",
-      parent: Some((8338379104227701)),
+      parent: Some((6895776049618612)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -8358,9 +8360,9 @@
       ],
     ),
     (
-      id: (2745448859207485),
+      id: (6762443140005278),
       name: "speed",
-      parent: Some((4437580048615144)),
+      parent: Some((6542550338253028)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -8377,9 +8379,9 @@
       ],
     ),
     (
-      id: (5279738424314480),
+      id: (1438226768075122),
       name: "Label",
-      parent: Some((2745448859207485)),
+      parent: Some((6762443140005278)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -8423,9 +8425,9 @@
       ],
     ),
     (
-      id: (3709085783310491),
+      id: (571183119955119),
       name: "Control",
-      parent: Some((2745448859207485)),
+      parent: Some((6762443140005278)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),
@@ -8491,9 +8493,9 @@
       ],
     ),
     (
-      id: (2443615603643321),
+      id: (8504202860683118),
       name: "Value",
-      parent: Some((2745448859207485)),
+      parent: Some((6762443140005278)),
       components: [
         Transform((
           position: (0.0, 0.0, 0.0),

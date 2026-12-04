@@ -734,11 +734,14 @@ def physics():
     chain = sc.spawn("Chain", at=(-5.5, 0, -1.0))
     half = 0.3
 
-    def link_joint(i):
+    # Anchors are in each body's own space, scaled with it (a link is 0.3 high, the ball 1.3):
+    # half a link above and below is 0.3 m in the world.
+    def link_joint(i, height=0.3):
         if i == 0:
-            return comp("Joint", kind=E("Ball"), anchor=(0.0, half, 0.0), connected_anchor=(-5.5, 6.85 + half, -1.0))
-        return comp("Joint", kind=E("Ball"), connected=f"entity:Chain/Link {i}", anchor=(0.0, half, 0.0),
-                    connected_anchor=(0.0, -half, 0.0))
+            return comp("Joint", kind=E("Ball"), anchor=(0.0, half / height, 0.0),
+                        connected_anchor=(-5.5, 6.85 + half, -1.0))
+        return comp("Joint", kind=E("Ball"), connected=f"entity:Chain/Link {i}", anchor=(0.0, half / height, 0.0),
+                    connected_anchor=(0.0, -half / 0.3, 0.0))
     for i in range(8):
         sc.spawn(f"Link {i + 1}", renderer("capsule", steel), comp("RigidBody", mass=0.5, angular_damping=0.2),
                  comp("Collider", shape=E("Capsule"), fit_to_mesh=True), link_joint(i), parent=chain,
@@ -746,7 +749,7 @@ def physics():
     sc.spawn("Wrecking Ball", renderer("sphere", material("Dark Iron", base=(0.12, 0.12, 0.13), metallic=1.0,
                                                           smoothness=0.55)),
              comp("RigidBody", mass=30.0, continuous=True), comp("Collider", shape=E("Sphere"), fit_to_mesh=True),
-             link_joint(8), parent=chain, at=(0, 6.85 - 8 * 0.6 - 0.25, 0), scale=(1.3, 1.3, 1.3))
+             link_joint(8, 1.3), parent=chain, at=(0, 6.85 - 8 * 0.6 - 0.25, 0), scale=(1.3, 1.3, 1.3))
 
     # A see-saw: a plank on a hinge (to the world) over a wedge.
     sc.spawn("Wedge", renderer("cube", wall), comp("Collider", fit_to_mesh=True), at=(7, 0.35, 4), rot=(0, 0, 45),

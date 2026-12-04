@@ -35,9 +35,7 @@
             ),
             (
               source: Control("<Gamepad>/leftStick"),
-              processors: [
-                DeadZone(0.15),
-              ],
+              processors: [],
               scheme: "Gamepad",
             ),
           ],
@@ -56,9 +54,7 @@
             ),
             (
               source: Control("<Gamepad>/rightStick"),
-              processors: [
-                DeadZone(0.15),
-              ],
+              processors: [],
               scheme: "Gamepad",
             ),
           ],
@@ -137,9 +133,7 @@
             ),
             (
               source: Control("<Gamepad>/leftStick"),
-              processors: [
-                DeadZone(0.15),
-              ],
+              processors: [],
               scheme: "Gamepad",
             ),
           ],
