@@ -2,7 +2,7 @@
 
 # Umbara Samples
 
-A tour of what [Umbara](https://github.com/umbara-engine/Umbara) 0.1.0 does, one scene per
+A tour of what [Umbara](https://github.com/umbara-engine/Umbara) 0.1.1 does, one scene per
 feature. Open the project in the editor (or play it built) and it starts on a menu; each card
 opens a sample, and **Esc** or its **Menu** button comes back.
 
